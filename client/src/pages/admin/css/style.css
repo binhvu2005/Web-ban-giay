@@ -1,0 +1,124 @@
+#sidebar a{
+    width: max-content;
+    height: 50px;
+    color: black;
+    background-color: rgb(77, 183, 245);
+}
+.login-container {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.login-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+}
+
+.btn {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    background-color: #007bff;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #0056b3;
+}
+.boddy {
+    background-image: url("https://images.unsplash.com/photo-1557683316-973673baf926?w=1920&h=1080&fit=crop");
+    background-size: cover; /* Đảm bảo hình nền phủ toàn bộ màn hình */
+    background-position: center; /* Căn giữa hình nền */
+    background-repeat: no-repeat; /* Ngăn không cho hình nền lặp lại */
+    width: 100%;
+    height: 100vh; /* Đảm bảo chiều cao toàn bộ màn hình */
+    margin: 0; /* Xóa lề mặc định của body */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+
+/* orderManagement.css */
+.container-fluid {
+    padding: 0;
+  }
+  
+  .table {
+    margin-top: 20px;
+  }
+  
+  .modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgb(0,0,0);
+    background-color: rgba(0,0,0,0.4);
+  }
+  
+  .modal-content {
+    background-color: #fefefe;
+    margin: 15% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%;
+  }
+  
+  .close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+  }
+  
+  .close:hover,
+  .close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  
+  .wrapper {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  #orderProducts {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  #orderProducts li {
+    margin-bottom: 5px;
+  }
+  

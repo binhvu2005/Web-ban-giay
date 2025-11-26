@@ -1,0 +1,7 @@
+#sidebar{
+    padding: 10px;
+    margin-left: 10px;
+}
+#sidebar a{
+    width: 200px !important;
+}

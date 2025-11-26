@@ -1,0 +1,441 @@
+{
+  "chats": [
+    {
+      "messList": [
+        {
+          "rule": 1,
+          "messContent": "sda"
+        },
+        {
+          "rule": 2,
+          "messContent": "ádasd"
+        },
+        {
+          "rule": 1,
+          "messContent": "ádasdas"
+        },
+        {
+          "rule": 1,
+          "messContent": "vỹ óc chó"
+        },
+        {
+          "rule": 2,
+          "messContent": "chuẩn"
+        }
+      ],
+      "id": "74437"
+    },
+    {
+      "messList": [
+        {
+          "rule": 1,
+          "messContent": "123"
+        },
+        {
+          "rule": 2,
+          "messContent": "123"
+        }
+      ],
+      "id": "84177"
+    },
+    {
+      "messList": [
+        {
+          "rule": 1,
+          "messContent": "alo"
+        },
+        {
+          "rule": 2,
+          "messContent": "sủa"
+        }
+      ],
+      "id": "95467"
+    },
+    {
+      "messList": [
+        {
+          "rule": 2,
+          "messContent": "alo"
+        },
+        {
+          "rule": 1,
+          "messContent": "123132"
+        }
+      ],
+      "id": "13742"
+    }
+  ],
+  "categories": [
+    {
+      "id": "shoe",
+      "name": "Giày",
+      "description": "Various types of shoes"
+    },
+    {
+      "id": "sandal",
+      "name": "Dép",
+      "description": "Various types of sandals"
+    },
+    {
+      "id": "accessory",
+      "name": "Phụ kiện",
+      "description": "Various types of accessories"
+    }
+  ],
+  "accounts": [
+    {
+      "id": "74437",
+      "nameAccount": "VŨ THANH BÌNH",
+      "email": "vubinh2005mt@gmail.com",
+      "password": "$2a$10$LlvfdoPdFnwn8iwVWMSNUeviGqt8FKIhTjVpUnBbPElRirxIoh8E2",
+      "img": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=400&h=400&fit=crop",
+      "status": 0,
+      "lock": "open",
+      "address": "chưa có",
+      "phone": "chưa có",
+      "cart": [],
+      "historyBuy": [
+        {
+          "idUser": "74437",
+          "productBuy": [
+            {
+              "idProduct": "12345",
+              "quantityBuy": 49
+            }
+          ],
+          "address": "Ha Dong, thanh pho Ha Noi, Vietnam",
+          "phone": "0847069658",
+          "status": 3,
+          "info": "Thành công"
+        },
+        {
+          "idUser": "74437",
+          "productBuy": [
+            {
+              "idProduct": "34567",
+              "quantityBuy": 4
+            }
+          ],
+          "address": "Ha Dong, thanh pho Ha Noi, Vietnam",
+          "phone": "0847069658",
+          "status": 3,
+          "info": "Thành công"
+        },
+        {
+          "idUser": "74437",
+          "productBuy": [
+            {
+              "idProduct": "34567",
+              "quantityBuy": 5364
+            },
+            {
+              "idProduct": "16178",
+              "quantityBuy": 323
+            },
+            {
+              "idProduct": "10112",
+              "quantityBuy": 221
+            }
+          ],
+          "address": "Ha Dong, thanh pho Ha Noi, Vietnam",
+          "phone": "0847069658",
+          "status": 3,
+          "info": "Thành công"
+        }
+      ]
+    },
+    {
+      "id": "84177",
+      "nameAccount": "Giày 2",
+      "email": "1@gmail.com",
+      "password": "$2a$10$4q.qzL1HomgHAVEob/1w/usWecOfMj7IBFTfwO.FmFoi1BkPpKiam",
+      "img": "https://th.bing.com/th/id/OIP._p7dSl1uR5eynQDkJyb1tgAAAA?rs=1&pid=ImgDetMain",
+      "status": 0,
+      "lock": "open",
+      "address": "chưa có",
+      "phone": "chưa có",
+      "cart": [],
+      "historyBuy": [
+        {
+          "idUser": "84177",
+          "productBuy": [
+            {
+              "idProduct": "19201",
+              "quantityBuy": 1
+            }
+          ],
+          "address": "Ha Dong, thanh pho Ha Noi, Vietnam",
+          "phone": "0847069658",
+          "status": 2,
+          "info": "Đang giao hàng"
+        }
+      ]
+    },
+    {
+      "id": "95467",
+      "nameAccount": "nguyễn huy hoàng",
+      "email": "nguyenhoang@gmail.com",
+      "password": "$2a$10$LTLWRVYUiRGUmTR0XqkbNu79NkVMwJCQdXIHcFzRku2X0s/g08Rii",
+      "img": "https://th.bing.com/th/id/OIP._p7dSl1uR5eynQDkJyb1tgAAAA?rs=1&pid=ImgDetMain",
+      "status": 0,
+      "lock": "open",
+      "address": "chưa có",
+      "phone": "chưa có",
+      "cart": [],
+      "historyBuy": []
+    },
+    {
+      "id": "13742",
+      "nameAccount": "alo",
+      "email": "vubinh20051mt@gmail.com",
+      "password": "$2a$10$ScuwGUpdTBOb.IL73UZRyOrnXh0u9NPMUv67t4ToJ/vL9.M.EFoWS",
+      "img": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop",
+      "status": 1,
+      "lock": "open",
+      "address": "chưa có",
+      "phone": "chưa có",
+      "cart": [],
+      "historyBuy": [
+        {
+          "idUser": "13742",
+          "productBuy": [
+            {
+              "idProduct": "16178",
+              "quantityBuy": 8
+            }
+          ],
+          "address": "Ha Dong, thanh pho Ha Noi, Vietnam",
+          "phone": "0847069658",
+          "status": 3,
+          "info": "Thành công"
+        },
+        {
+          "idUser": "13742",
+          "productBuy": [],
+          "address": "Ha Dong, thanh pho Ha Noi, Vietnam",
+          "phone": "0847069658",
+          "status": 1,
+          "info": "Thanh toán thành công"
+        },
+        {
+          "idUser": "13742",
+          "productBuy": [
+            {
+              "idProduct": "19201",
+              "quantityBuy": 1
+            },
+            {
+              "idProduct": "34567",
+              "quantityBuy": 1
+            }
+          ],
+          "address": "Ha Dong, thanh pho Ha Noi, Vietnam",
+          "phone": "0847069658",
+          "status": 1,
+          "info": "Thanh toán thành công"
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "nameProduct": "MEN-013222",
+      "id": "12345",
+      "img": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=600&fit=crop",
+      "category": "123",
+      "quantity": 451,
+      "price": 10000,
+      "star": 0,
+      "comments": []
+    },
+    {
+      "nameProduct": "MEN-02",
+      "id": "23456",
+      "img": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=600&h=600&fit=crop",
+      "category": "shoe",
+      "quantity": 250,
+      "price": 10000,
+      "comments": []
+    },
+    {
+      "id": "34567",
+      "nameProduct": "MEN-03",
+      "img": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=600&h=600&fit=crop",
+      "category": "shoe",
+      "quantity": 745,
+      "price": 10000,
+      "comments": [
+        {
+          "idUser": "74437",
+          "comment": "ok ",
+          "star": 4,
+          "date": "15/7/2024"
+        },
+        {
+          "idUser": "74437",
+          "comment": "vip đấy\n",
+          "star": 3,
+          "date": "15/7/2024"
+        }
+      ]
+    },
+    {
+      "nameProduct": "MEN-04",
+      "id": "45678",
+      "img": "https://images.unsplash.com/photo-1605348532760-6753d2c43329?w=600&h=600&fit=crop",
+      "category": "shoe",
+      "quantity": 399,
+      "price": 10000,
+      "comments": []
+    },
+    {
+      "nameProduct": "MEN-05",
+      "id": "56789",
+      "img": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=600&h=600&fit=crop",
+      "category": "shoe",
+      "quantity": 600,
+      "price": 10000,
+      "comments": []
+    },
+    {
+      "nameProduct": "MEN-06",
+      "id": "67890",
+      "img": "https://images.unsplash.com/photo-1605030753481-bb38b08c384a?w=600&h=600&fit=crop",
+      "category": "shoe",
+      "quantity": 279,
+      "price": 10000,
+      "comments": []
+    },
+    {
+      "nameProduct": "MEN-07",
+      "id": "78901",
+      "img": "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=600&h=600&fit=crop",
+      "category": "shoe",
+      "quantity": 800,
+      "price": 10000,
+      "comments": []
+    },
+    {
+      "nameProduct": "MEN-08",
+      "id": "89012",
+      "img": "https://images.unsplash.com/photo-1605812860427-4024433a70fd?w=600&h=600&fit=crop",
+      "category": "shoe",
+      "quantity": 450,
+      "price": 10000,
+      "comments": []
+    },
+    {
+      "nameProduct": "MEN-09",
+      "id": "90123",
+      "img": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=600&h=600&fit=crop",
+      "category": "shoe",
+      "quantity": 550,
+      "price": 10000,
+      "comments": []
+    },
+    {
+      "nameProduct": "dép vip",
+      "id": "10112",
+      "img": "https://cf.shopee.vn/file/e013c9061904cdd495c0e7f4d01fd1d8",
+      "category": "sandal",
+      "quantity": 727,
+      "price": 450000,
+      "comments": [
+        {
+          "idUser": "74437",
+          "comment": "ok ",
+          "star": 4,
+          "date": "15/7/2024"
+        }
+      ]
+    },
+    {
+      "nameProduct": "dép da",
+      "id": "12134",
+      "img": "https://cf.shopee.vn/file/f214dccc63340c1a729872a119ab72e1",
+      "category": "sandal",
+      "quantity": 850,
+      "price": 4450000,
+      "comments": []
+    },
+    {
+      "nameProduct": "dép ong vàng lung linh",
+      "id": "13145",
+      "img": "https://th.bing.com/th/id/OIP.BvQkYomXrcBb0Iwz-ed33AHaHa?rs=1&pid=ImgDetMain",
+      "category": "sandal",
+      "quantity": 780,
+      "price": 4950000,
+      "comments": []
+    },
+    {
+      "nameProduct": "MEN-01",
+      "id": "14156",
+      "img": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&h=600&fit=crop",
+      "category": "accessory",
+      "quantity": 220,
+      "price": 10000,
+      "comments": []
+    },
+    {
+      "nameProduct": "MEN-02",
+      "id": "15167",
+      "img": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&h=600&fit=crop",
+      "category": "accessory",
+      "quantity": 340,
+      "price": 10000,
+      "comments": []
+    },
+    {
+      "nameProduct": "MEN-03",
+      "id": "16178",
+      "img": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&h=600&fit=crop",
+      "category": "accessory",
+      "quantity": 99,
+      "price": 10000,
+      "comments": [
+        {
+          "idUser": "74437",
+          "comment": "ok ",
+          "star": 4,
+          "date": "15/7/2024"
+        }
+      ]
+    },
+    {
+      "nameProduct": "MEN-04",
+      "id": "17189",
+      "img": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600&h=600&fit=crop",
+      "category": "accessory",
+      "quantity": 87,
+      "price": 10000,
+      "comments": []
+    },
+    {
+      "nameProduct": "MEN-05",
+      "id": "18190",
+      "img": "https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?w=600&h=600&fit=crop",
+      "category": "accessory",
+      "quantity": 320,
+      "price": 10000,
+      "comments": []
+    },
+    {
+      "nameProduct": "MEN-06",
+      "id": "19201",
+      "img": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&h=600&fit=crop",
+      "category": "accessory",
+      "quantity": 227,
+      "price": 10000,
+      "comments": []
+    },
+    {
+      "id": "34567",
+      "nameProduct": "MEN-03",
+      "img": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=600&h=600&fit=crop",
+      "category": "shoe",
+      "quantity": 750,
+      "price": 10000,
+      "comments": []
+    }
+  ]
+}

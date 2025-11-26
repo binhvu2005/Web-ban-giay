@@ -1,0 +1,124 @@
+/* styles/history.css */
+
+/* Container chính của bảng lịch sử */
+.history-container {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  /* Bảng lịch sử mua hàng */
+  .historyList {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+  }
+  
+  /* Tiêu đề bảng */
+  .historyList thead {
+    background-color: #f4f4f4;
+  }
+  
+  .historyList th {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 2px solid #ddd;
+    font-weight: bold;
+    color: #333;
+  }
+  
+  /* Dữ liệu bảng */
+  .historyList tbody td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  /* Tô màu hàng lẻ để dễ đọc */
+  .historyList tbody tr:nth-child(odd) {
+    background-color: #e6e4e4;
+  }
+  
+  /* Tô màu hàng chẵn */
+  .historyList tbody tr:nth-child(even) {
+    background-color: #f1efef;
+  }
+  
+  /* Kích thước chữ cho dữ liệu bảng */
+  .historyList td {
+    font-size: 14px;
+    color: #555;
+  }
+  
+  /* Căn chỉnh văn bản */
+  .historyList td {
+    text-align: left;
+  }
+  
+  /* Định dạng số tiền */
+  .historyList td:last-child {
+    text-align: left;
+  }
+  
+  /* Thêm hiệu ứng khi di chuột qua hàng */
+  .historyList tbody tr:hover {
+    background-color: #b1afaf;
+  }
+  
+  /* Định dạng cho trạng thái đơn hàng */
+  .historyList .status1 {
+    font-weight: bold;
+    color: #007bff;
+  }
+  .private-info {
+    max-height: 600px; /* Adjust this value based on your needs */
+    overflow-y: auto;  /* Enable vertical scrolling */
+    margin: 20px;
+  }
+  
+  /* Table styling */
+  .historyList {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .historyList th, .historyList td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+  }
+  
+  .historyList th {
+    background-color: #fcb724;
+    margin: 0;
+    height: 50px;;
+  }
+  
+  /* Add some styling for the table header */
+  .historyList thead {
+    position: -webkit-sticky; /* For Safari */
+    position: sticky;
+    top: 0;
+    background: #f4f4f4;
+    z-index: 1;
+  }
+  
+  /* Optional: Styling for buttons and other elements */
+  .historyList button {
+    margin: 0 5px;
+    padding: 5px 10px;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 10px;
+    border: none;
+    background-color: #54bff0;;
+  }
+  
+  .historyList button:hover {
+    background-color: #1c50fa;
+  }
+  .profileContent{
+    display: flex;
+  
+    flex-direction: column;
+  }
+  
